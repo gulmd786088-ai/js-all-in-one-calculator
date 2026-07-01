@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All in one cal</title>
+    <style>
+        .page{
+            width: 600px;
+            height: 400px;
+            /* background-color: red; */
+            border: 2px solid red;
+            margin: 50px auto;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            font-family: sans-serif;
+        }
+        .page h1{
+            color: red;
+        }
+        .page h2{
+            color: blue;
+        }
+        .page input{
+            width: 70%;
+            padding: 13px;
+            border: 1px solid #ccc;
+            font-family: sans-serif;
+            font-size: 18px;
+        }
+        .page button{
+            width: 200px;
+            padding: 15px;
+            border: none;
+            background-color: red;
+            font-family: sans-serif;
+            color: white;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <h1>All in one calculator</h1>
+        <h2>Your Result Is Here : <span id="result"></span></h2>
+        <input type="text" id="number">
+        <br>
+        <br>
+        <button onclick="caculate()">Calculate</button>
+    </div>
+
+    <script>
+        function caculate()
+        {
+            var number = document.getElementById("number").value;
+            var result = document.getElementById("result");
+            result.innerHTML = eval(number);
+        }
+    </script>
+
+</body>
+</html>
